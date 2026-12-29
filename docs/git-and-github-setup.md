@@ -1,4 +1,4 @@
-Git and GitHub Setup Guide for a C# .NET Project
+#Git and GitHub Setup Guide for a C# .NET Project
 This guide explains how to create a local C# console project, track it with Git, connect it to a GitHub repository, and upload the project.
 
 The commands use Windows PowerShell. Replace placeholder values such as YourPCUser and YOUR_GITHUB_USERNAME with your own details when following the guide.
