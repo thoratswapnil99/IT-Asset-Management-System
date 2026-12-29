@@ -68,6 +68,7 @@ The command creates the starter project files, including:
 - Program.cs – the application's entry point.
 - IT-Asset-Management-System.csproj – the C# project configuration file.
 - obj/ – generated build and restore files.
+
 Run the starter application:
 ```powershell
 dotnet run
@@ -160,10 +161,10 @@ A successful push displays progress information and confirms that main was uploa
 
 ## 15. Verify the repository
 Refresh the GitHub repository page. Confirm that the expected files are visible, such as:
-.gitignore
-IT-Asset-Management-System.csproj
-Program.cs
-README.md
+- `.gitignore`
+- `IT-Asset-Management-System.csproj`
+- `Program.cs`
+- `README.md`
 The exact files may differ as the project grows. Confirm that no private credentials, personal files, or unnecessary generated folders have been uploaded.
 
 ## 16. Useful Git commands
@@ -219,4 +220,5 @@ By completing this setup, you practise how to:
 - Create a GitHub repository and connect it to a local project.
 - Resolve the initial-history situation when a remote README already exists.
 - Push code to GitHub and verify the uploaded repository.
-Note: Replace all example placeholders with your own values when executing commands. Never commit passwords, access tokens, private keys, or other secrets to GitHub.
+
+**Note:** Replace all example placeholders with your own values when executing commands. Never commit passwords, access tokens, private keys, or other secrets to GitHub.
